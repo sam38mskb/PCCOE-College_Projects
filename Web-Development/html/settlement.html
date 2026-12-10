@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayMate - Settlement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Smart Settlement</h1>
+  <p>Balance shared expenses fairly</p>
+  <button onclick="toggleTheme()">Toggle Dark Mode</button>
+</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="expenses.html">Expenses</a>
+  <a href="settlement.html">Settlement</a>
+  <a href="chores.html">Chores</a>
+  <a href="analytics.html">Analytics</a>
+</nav>
+
+<main>
+  <h2>Settlement Summary</h2>
+  <p>Expenses are divided equally among the three roommates.</p>
+
+  <div class="card">
+    <h3>Payment Suggestions</h3>
+    <div id="settlementResults"></div>
+  </div>
+
+  <button onclick="calculateSettlement()">Calculate Again</button>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

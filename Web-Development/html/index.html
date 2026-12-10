@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayMate - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>StayMate</h1>
+  <p>Smart Living, Shared Better</p>
+  <button onclick="toggleTheme()">Toggle Dark Mode</button>
+</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="expenses.html">Expenses</a>
+  <a href="settlement.html">Settlement</a>
+  <a href="chores.html">Chores</a>
+  <a href="analytics.html">Analytics</a>
+</nav>
+
+<main>
+  <h2>Welcome to StayMate!</h2>
+  <p>Manage your shared living expenses and daily tasks.</p>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Total Expenses</h3>
+      <p id="totalExpenses">&#8377;0</p>
+    </div>
+    <div class="card">
+      <h3>Total Roommates</h3>
+      <p>3</p>
+    </div>
+    <div class="card">
+      <h3>Pending Tasks</h3>
+      <p id="pendingTasks">0</p>
+    </div>
+  </section>
+
+  <h2>Quick Access</h2>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Expense Manager</h3>
+      <p>Track shared expenses.</p>
+      <a href="expenses.html">Manage Expenses</a>
+    </div>
+    <div class="card">
+      <h3>Smart Settlement</h3>
+      <p>Calculate who owes whom.</p>
+      <a href="settlement.html">View Settlement</a>
+    </div>
+    <div class="card">
+      <h3>Chore Manager</h3>
+      <p>Distribute household tasks.</p>
+      <a href="chores.html">Manage Chores</a>
+    </div>
+    <div class="card">
+      <h3>Analytics</h3>
+      <p>View expense statistics.</p>
+      <a href="analytics.html">View Analytics</a>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

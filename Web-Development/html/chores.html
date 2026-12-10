@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayMate - Chores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Chore Manager</h1>
+  <p>Share household responsibilities</p>
+  <button onclick="toggleTheme()">Toggle Dark Mode</button>
+</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="expenses.html">Expenses</a>
+  <a href="settlement.html">Settlement</a>
+  <a href="chores.html">Chores</a>
+  <a href="analytics.html">Analytics</a>
+</nav>
+
+<main>
+  <h2>Assign a New Chore</h2>
+
+  <form id="choreForm" class="form-card">
+    <label>Task Name</label>
+    <input type="text" id="taskName" placeholder="Example: Clean kitchen" required>
+
+    <label>Assign To</label>
+    <select id="assignedTo">
+      <option value="Roommate 1">Roommate 1</option>
+      <option value="Roommate 2">Roommate 2</option>
+      <option value="Roommate 3">Roommate 3</option>
+    </select>
+
+    <label>Due Date</label>
+    <input type="date" id="dueDate" required>
+
+    <button type="submit">Add Chore</button>
+  </form>
+
+  <h2>Household Tasks</h2>
+  <div id="choreList"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

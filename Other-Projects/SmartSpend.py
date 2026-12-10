@@ -1,5 +1,7 @@
 from tkinter import *
 from tkinter import ttk, messagebox
+from matplotlib.figure import Figure
+from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 import json
 
 # ==========================================
@@ -145,6 +147,9 @@ sidebar.pack_propagate(False)
 
 main_area = Frame(root, bg=BG)
 main_area.pack(side=RIGHT, fill=BOTH, expand=True)
+
+# analytics_frame=Frame(main_area,bg="#1E293B")
+# analytics_frame.pack()
 
 
 def clear_screen():
@@ -561,8 +566,19 @@ def show_analytics():
                 f"{percentage:.1f}%"
             )
         )
-
-
+    analytics_frame=Frame(main_area,bg="#1E293B")
+    analytics_frame.pack(expand=True,fill="both")
+    graph_frame=Frame(analytics_frame,bg="#1E293B")
+    graph_frame.pack(fill="both",expand=True,padx=20,pady=10)
+    categories=list(category_totals.keys())
+    amounts=list(category_totals.values())
+    fig=Figure(figsize=(5,4),dpi=100)
+    ax=fig.add_subplot(111)
+    ax.pie(amounts,labels=categories,autopct="%1.1f%%",startangle=90)
+    ax.set_title("Category-wise Expenses")
+    canvas=FigureCanvasTkAgg(fig,master=graph_frame)
+    canvas.draw()
+    canvas.get_tk_widget().pack(fill="both",expand=True)
 # ==========================================
 # 9. SIDEBAR NAVIGATION
 # ==========================================
